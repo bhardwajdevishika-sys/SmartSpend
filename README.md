@@ -1,4 +1,6 @@
 # SmartSpend
+
+**[Open the live demo ↗](https://bhardwajdevishika-sys.github.io/SmartSpend/)**
 A polished, responsive personal finance dashboard with local data storage. Designed as a practical frontend development and QA portfolio project.
 
 ## Features
